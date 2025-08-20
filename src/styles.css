@@ -1,0 +1,143 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #111;
+  transition: background 0.3s ease, color 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+.dark {
+  background-color: #121212;
+  color: #e4e4e4;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+
+.dark .container {
+  background: #1e1e1e;
+  color: #e4e4e4;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #6366f1;
+  color: white;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #4f46e5;
+}
+
+button.delete {
+  background-color: #ef4444;
+}
+button.delete:hover {
+  background-color: #dc2626;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+input, select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.estimate {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  background-color: #10b981;
+}
+
+.estimate:hover {
+  background-color: #059669;
+}
+
+.estimate-box {
+  padding: 1rem;
+  background-color: #ecfdf5;
+  border-left: 4px solid #10b981;
+  margin-bottom: 1.5rem;
+  border-radius: 6px;
+}
+
+.dark .estimate-box {
+  background-color: #134e4a;
+  color: #d1fae5;
+  border-left-color: #22c55e;
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.log-table th, .log-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.log-table input {
+  width: 90%;
+  padding: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.log-table select {
+  font-size: 0.9rem;
+  padding: 0.3rem;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chart-wrap {
+  max-width: 500px;
+  margin-top: 2rem;
+}
